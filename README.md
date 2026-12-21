@@ -14,6 +14,7 @@ A web-based **Hospital Management System** built with **Flask** and **MySQL**. I
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
 - [Project Structure](#-project-structure)
+- [Workflow](#-workflow)
 - [Database Design](#-database-design)
 - [Getting Started](#-getting-started)
 - [Configuration](#-configuration)
@@ -79,7 +80,10 @@ hospital_management_system/
 ```
 
 ---
-## WORKFLOW DIAGRAM
+
+## 🔄 Workflow
+
+```mermaid
 flowchart TD
     A([Open the app]) --> B{Logged in?}
     B -- No --> C[Login page]
@@ -102,6 +106,11 @@ flowchart TD
 
     E --> L[Logout]
     L --> C
+```
+
+**Appointment booking flow:** add the patient and doctor (if not already there) → book the appointment with date and time → update its status to `Completed` or `Cancelled`.
+
+---
 
 ##  Database Design
 
