@@ -9,7 +9,7 @@ A web-based **Hospital Management System** built with **Flask** and **MySQL**. I
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
@@ -39,7 +39,7 @@ A web-based **Hospital Management System** built with **Flask** and **MySQL**. I
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Layer      | Technology                                |
 | ---------- | ----------------------------------------- |
@@ -50,7 +50,7 @@ A web-based **Hospital Management System** built with **Flask** and **MySQL**. I
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 hospital_management_system/
@@ -80,7 +80,7 @@ hospital_management_system/
 
 ---
 
-## 🗄 Database Design
+##  Database Design
 
 The database `hospital_db` contains four tables:
 
@@ -103,7 +103,7 @@ patients (1) ────< appointments >──── (1) doctors
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -148,7 +148,7 @@ mysql -u root -p < hospital_db.sql
 
 Or import `hospital_db.sql` through **phpMyAdmin** (Import tab).
 
-> ⚠️ The script runs `DROP TABLE IF EXISTS` on all four tables, so re-importing will **erase existing data**.
+>  The script runs `DROP TABLE IF EXISTS` on all four tables, so re-importing will **erase existing data**.
 
 **5. Configure database credentials**
 
@@ -168,7 +168,7 @@ http://127.0.0.1:5000
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 Settings live in `config.py` and are read from **environment variables**, with these defaults:
 
@@ -202,7 +202,7 @@ Alternatively, edit the default values directly in `config.py` for local develop
 
 ---
 
-## 💻 Usage
+##  Usage
 
 Log in with the demo account:
 
@@ -221,7 +221,7 @@ The sample SQL data includes 3 patients, 3 doctors, and 3 appointments so you ca
 
 ---
 
-## 🧭 Application Routes
+##  Application Routes
 
 | Route                              | Methods   | Description                           |
 | ---------------------------------- | --------- | ------------------------------------- |
@@ -244,7 +244,7 @@ The sample SQL data includes 3 patients, 3 doctors, and 3 appointments so you ca
 
 ---
 
-## 📚 DBMS Concepts Demonstrated
+##  DBMS Concepts Demonstrated
 
 - Primary keys and auto-increment IDs
 - Foreign keys with `ON DELETE CASCADE`
@@ -258,7 +258,7 @@ The sample SQL data includes 3 patients, 3 doctors, and 3 appointments so you ca
 
 ---
 
-## 🔒 Security Notes
+##  Security Notes
 
 This project is intended for **learning and demonstration**. Before using anything similar in production, address the following:
 
@@ -270,7 +270,7 @@ This project is intended for **learning and demonstration**. Before using anythi
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - [ ] Hash admin passwords and support multiple admin / staff roles
 - [ ] CSRF protection and POST-based deletes
@@ -283,7 +283,7 @@ This project is intended for **learning and demonstration**. Before using anythi
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions, issues, and feature requests are welcome!
 
