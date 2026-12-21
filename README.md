@@ -79,6 +79,29 @@ hospital_management_system/
 ```
 
 ---
+## WORKFLOW DIAGRAM
+flowchart TD
+    A([Open the app]) --> B{Logged in?}
+    B -- No --> C[Login page]
+    C --> D{Valid credentials?}
+    D -- No --> C
+    D -- Yes --> E[Dashboard]
+    B -- Yes --> E
+
+    E --> P[Patients]
+    E --> Dr[Doctors]
+    E --> Ap[Appointments]
+
+    P --> P1[Add / View / Edit / Delete / Search]
+    Dr --> D1[Add / View / Edit / Delete / Search]
+    Ap --> A1[Book / View / Edit / Delete / Filter by status]
+
+    P1 --> DB[(MySQL: hospital_db)]
+    D1 --> DB
+    A1 --> DB
+
+    E --> L[Logout]
+    L --> C
 
 ##  Database Design
 
