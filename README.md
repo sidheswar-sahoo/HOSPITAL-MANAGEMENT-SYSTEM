@@ -295,10 +295,5 @@ Contributions, issues, and feature requests are welcome!
 
 ---
 
-## 📄 License
-
-This project is released for educational purposes. Add a license of your choice (e.g. [MIT](https://choosealicense.com/licenses/mit/)) by creating a `LICENSE` file.
-
----
 
 ⭐ If you found this project useful, consider giving it a star!
